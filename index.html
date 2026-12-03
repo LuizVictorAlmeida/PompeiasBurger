@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pompeia's Burger — Lanches Artesanais &amp; Beirutes | Rua Santa Cruz, 1867</title>
+  <meta
+    name="description"
+    content="Pompeia's Burger na Rua Santa Cruz, 1867 — Vila Mariana. X-Salada raiz no papel, hambúrgueres suculentos, maionese artesanal e beirutes gigantes. Monte seu pedido direto!"
+  />
+  <meta name="theme-color" content="#14110f" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#topo" class="brand">
+        <span class="brand-badge">PB</span>
+        <span class="brand-name">POMPEIA'S BURGER</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegação principal">
+        <a href="#cardapio">Cardápio &amp; Pedido</a>
+        <a href="#diferenciais">Nossa Chapa</a>
+        <a href="#local">Unidade Santa Cruz</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#cardapio" class="btn btn-primary btn-sm">Montar Pedido</a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileNav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobileNav" aria-hidden="true">
+      <div class="mobile-nav-inner">
+        <a href="#cardapio">Cardápio Interativo</a>
+        <a href="#diferenciais">Maionese &amp; Beirutes</a>
+        <a href="#local">Rua Santa Cruz, 1867</a>
+        <a href="#cardapio" class="btn btn-primary">Montar Meu Pedido Agora</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="topo">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="open-pill" id="openStatus">
+            <span class="pulse" aria-hidden="true"></span>
+            <span>Rua Santa Cruz, 1867 · Todos os dias até 23h</span>
+          </div>
+
+          <h1 class="hero-title">
+            HAMBÚRGUER RAIZ NO PAPEL. <span>BEIRUTE DE RESPEITO.</span>
+          </h1>
+
+          <p class="hero-lead">
+            Carne suculenta na chapa quente, maionese artesanal da casa e beirutes gigantes feitos
+            pra matar a fome de verdade na Vila Mariana. Monte sua sacola aqui e peça direto sem
+            burocracia!
+          </p>
+
+          <div class="hero-actions">
+            <a href="#cardapio" class="btn btn-primary">Montar Pedido Direto</a>
+            <a href="tel:+551127291269" class="btn btn-outline">Ligar (11) 2729-1269</a>
+          </div>
+
+          <div class="hero-proof">
+            <div><strong>No Papel</strong><span>Estilo clássico paulistano</span></div>
+            <div><strong>Maionese da Casa</strong><span>Receita artesanal cremosa</span></div>
+            <div><strong>Até 23h</strong><span>Salão, retirada e delivery</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="burger-poster">
+            <img
+              src="img/hero-burger.jpg"
+              alt="Hambúrguer artesanal suculento com queijo derretido no Pompeia's Burger"
+              width="1400"
+              height="933"
+              fetchpriority="high"
+            />
+            <div class="poster-sticker">
+              <span>CHAPA QUENTE</span>
+              <strong>X-SALADA &amp; BEIRUTES</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Menu + Direct Order Bag (Design Spell) -->
+    <section class="section menu-section" id="cardapio">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Peça Direto · Mais Rápido e Sem Taxa de App</p>
+            <h2 class="section-title">ESCOLHA SEUS LANCHES E ENVIE NA HORA</h2>
+          </div>
+          <p class="section-desc">
+            Toque em <strong>+ Adicionar</strong> nos seus favoritos. Sua sacola vai montando
+            automaticamente abaixo para enviar pronto no WhatsApp!
+          </p>
+        </div>
+
+        <div class="cat-tabs" role="tablist">
+          <button type="button" class="cat-btn is-active" data-cat="todos" role="tab" aria-selected="true">Todos</button>
+          <button type="button" class="cat-btn" data-cat="burgers" role="tab" aria-selected="false">Hambúrgueres</button>
+          <button type="button" class="cat-btn" data-cat="beirutes" role="tab" aria-selected="false">Beirutes</button>
+          <button type="button" class="cat-btn" data-cat="combos" role="tab" aria-selected="false">Combos &amp; Fritas</button>
+        </div>
+
+        <div class="menu-grid" id="menuGrid">
+          <!-- Rendered cleanly in HTML for SEO & instant paint -->
+          <article class="item-card" data-cat="burgers">
+            <div class="item-img">
+              <img src="img/burger-duplo.jpg" alt="X-Salada Clássico Pompeia's" loading="lazy" />
+              <span class="item-badge">Mais Pedido</span>
+            </div>
+            <div class="item-body">
+              <h3>X-Salada Clássico Pompeia's</h3>
+              <p>Hambúrguer suculento na chapa, queijo derretido, alface fresca, tomate e nossa maionese artesanal.</p>
+              <div class="item-foot">
+                <span class="item-note">No pão fofinho · Servido no papel</span>
+                <button type="button" class="add-btn" data-id="xsalada" data-name="X-Salada Clássico Pompeia's">+ Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="item-card" data-cat="burgers">
+            <div class="item-img">
+              <img src="img/burger-bacon.jpg" alt="Duplo Cheddar & Bacon Crocante" loading="lazy" />
+              <span class="item-badge">Monstro</span>
+            </div>
+            <div class="item-body">
+              <h3>Duplo Bacon &amp; Queijo</h3>
+              <p>Dois hambúrgueres altos na chapa, dupla camada de queijo derretido, bacon crocante e maionese da casa.</p>
+              <div class="item-foot">
+                <span class="item-note">Dupla carne · Sabor intenso</span>
+                <button type="button" class="add-btn" data-id="duplobacon" data-name="Duplo Bacon & Queijo">+ Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="item-card" data-cat="burgers">
+            <div class="item-img">
+              <img src="img/hero-burger.jpg" alt="X-Egg Especial da Casa" loading="lazy" />
+            </div>
+            <div class="item-body">
+              <h3>X-Egg Especial</h3>
+              <p>Hambúrguer artesanal, ovo na chapa com gema no ponto, queijo prata, salada fresca e maionese verde.</p>
+              <div class="item-foot">
+                <span class="item-note">Clássico de lanchonete paulistana</span>
+                <button type="button" class="add-btn" data-id="xegg" data-name="X-Egg Especial">+ Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="item-card" data-cat="beirutes">
+            <div class="item-img">
+              <img src="img/beirute-sanduiche.jpg" alt="Beirute de Filé Mignon Gigante" loading="lazy" />
+              <span class="item-badge">Serve até 2</span>
+            </div>
+            <div class="item-body">
+              <h3>Beirute de Filé Mignon</h3>
+              <p>Pão sírio prensado crocante, tiras generosas de filé mignon, queijo, presunto, ovo, tomate, alface e maionese.</p>
+              <div class="item-foot">
+                <span class="item-note">Famoso pelo tamanho generoso</span>
+                <button type="button" class="add-btn" data-id="beirutefile" data-name="Beirute de Filé Mignon">+ Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="item-card" data-cat="beirutes">
+            <div class="item-img">
+              <img src="img/beirute-sanduiche.jpg" alt="Beirute de Frango com Catupiry" loading="lazy" />
+            </div>
+            <div class="item-body">
+              <h3>Beirute de Frango Especial</h3>
+              <p>Filé de frango acebolado na chapa, queijo derretido, bacon opcional, salada fresca e molho da casa no pão sírio.</p>
+              <div class="item-foot">
+                <span class="item-note">Leve, recheado e quentinho</span>
+                <button type="button" class="add-btn" data-id="beirutefrango" data-name="Beirute de Frango Especial">+ Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="item-card" data-cat="combos">
+            <div class="item-img">
+              <img src="img/fritas-combo.jpg" alt="Combo Lanche com Batata Frita e Refri" loading="lazy" />
+              <span class="item-badge">Custo-Benefício</span>
+            </div>
+            <div class="item-body">
+              <h3>Combo Pompeia's + Fritas</h3>
+              <p>Escolha seu lanche clássico acompanhado de porção caprichada de batata frita crocante e maionese extra.</p>
+              <div class="item-foot">
+                <span class="item-note">Ideal para almoço ou jantar</span>
+                <button type="button" class="add-btn" data-id="combo" data-name="Combo Pompeia's + Fritas">+ Adicionar</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Direct Order Checkout Box -->
+        <div class="order-box" id="orderBox">
+          <div class="order-box-head">
+            <div>
+              <span class="eyebrow">Sua Sacola de Pedido</span>
+              <h3>Resumo para envio no WhatsApp</h3>
+            </div>
+            <button type="button" class="clear-btn" id="clearBagBtn">Limpar</button>
+          </div>
+
+          <div class="bag-items" id="bagItems">
+            <p class="bag-empty">Nenhum item selecionado ainda — toque em "+ Adicionar" nos lanches acima.</p>
+          </div>
+
+          <div class="order-options">
+            <div class="field">
+              <label for="custName">Seu nome</label>
+              <input type="text" id="custName" placeholder="Ex.: Lucas Almeida" />
+            </div>
+            <div class="field">
+              <label for="deliveryMode">Como prefere receber?</label>
+              <select id="deliveryMode">
+                <option value="Entrega (Delivery Vila Mariana / Santa Cruz)">Entrega (Delivery)</option>
+                <option value="Retirada no Balcão (Rua Santa Cruz, 1867)">Retirada no Balcão</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="orderNotes">Ponto da carne / Observações</label>
+              <input type="text" id="orderNotes" placeholder="Ex.: Sem cebola, maionese extra, ponto bem passado..." />
+            </div>
+          </div>
+
+          <p class="form-msg" id="bagMsg" role="alert"></p>
+
+          <button type="button" class="btn btn-primary btn-full" id="sendOrderBtn">
+            Enviar Pedido no WhatsApp &amp; Confirmar Valores
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Pompeia's -->
+    <section class="section vibe-section" id="diferenciais">
+      <div class="container vibe-grid">
+        <div class="vibe-card">
+          <span>01</span>
+          <h3>Lanchonete Raiz de Verdade</h3>
+          <p>Nada de mini-lanche caro: aqui o X-Salada vem farto, quentinho no papel e com ingrediente fresco todo dia.</p>
+        </div>
+        <div class="vibe-card">
+          <span>02</span>
+          <h3>Beirute Que Alimenta Dois</h3>
+          <p>Pão sírio crocante recheado de ponta a ponta — campeão de pedidos nas noites da Vila Mariana.</p>
+        </div>
+        <div class="vibe-card">
+          <span>03</span>
+          <h3>Peça no Balcão ou em Casa</h3>
+          <p>Na Rua Santa Cruz, 1867 — fácil de estacionar, retirar rápido ou receber quentinho em casa.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location -->
+    <section class="section local-section" id="local">
+      <div class="container local-box">
+        <div>
+          <p class="eyebrow">Unidade Vila Mariana / Santa Cruz</p>
+          <h2 class="section-title">RUA SANTA CRUZ, 1867</h2>
+          <p class="local-desc">
+            Aberto todos os dias até as 23h · Telefone: (11) 2729-1269 · Instagram: @pompeiasburger
+          </p>
+        </div>
+        <div class="local-btns">
+          <a
+            href="https://www.google.com/maps/search/?api=1&query=Rua+Santa+Cruz+1867+Vila+Mariana+Sao+Paulo"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary"
+          >
+            Abrir no Google Maps
+          </a>
+          <a
+            href="https://www.instagram.com/pompeiasburger/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-outline"
+          >
+            Ver @pompeiasburger
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Pompeia's Burger</strong> · Rua Santa Cruz, 1867 — Vila Mariana, São Paulo - SP</p>
+      <p>© 2026 Pompeia's Burger — Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Bag Bar -->
+  <div class="sticky-bag" id="stickyBag" aria-hidden="true">
+    <div class="container sticky-bag-inner">
+      <div>
+        <strong id="stickyCount">0 itens</strong>
+        <span>na sua sacola</span>
+      </div>
+      <a href="#orderBox" class="btn btn-primary btn-sm">Finalizar Pedido →</a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
